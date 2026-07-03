@@ -1,0 +1,89 @@
+/* css */
+
+body {
+    background-color: #222;
+}
+main {
+    width:393px; min-height: 852px;
+    background-image: url(../images/bg.jpg);
+    background-size: 100% auto;
+    background-position: center;
+    margin: 0 auto;
+    position: relative;
+}
+/* ================================================ title 시작 */
+.title {
+    text-align: center;
+    padding-top: 150px;
+    margin-bottom: 158.5px;
+}
+.title * {letter-spacing: -0.02;}
+.title p {
+    font-family: "ADLaM Display", system-ui;
+    font-size: 0.75em;
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+}
+.title h1 {
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+/* =============================================== contents 시작 */
+
+main .contents {
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    gap: 11px;
+}
+main .contents * {
+    width:300px; height: 42px;
+    border-radius: 20px;
+}
+/* 입력 전 */
+main .contents .nickname {
+    background-color: #fff;
+    border: 1px solid #BAABAB ;
+    color: #000; /* 입력했을 때 글자 */
+    text-align: center;
+}
+/* 입력 후 */
+main .contents .nickname::placeholder {color: #BCBCBC;}
+main .contents .nickname:focus {border-color: #F8C945;}
+
+
+main .contents #mood_selection_btn {
+    background-color: #fff;
+    border: 1px solid #BAABAB ;
+}
+main .contents #mood_diary {
+    background-color: #BAABAB;
+    border: 1px solid #fff;
+    color: #fff;
+}
+
+/* ================================================ popup */
+.popup {
+    background-color: #fff;
+    width: 317px; height: 310px;
+    border-radius: 20px;
+    padding: 20px 10px;
+    display: flex;
+    flex-flow: column nowrap;
+    position: absolute;
+    left:38px; top:240px;
+
+}
+.popup .diray {
+    font-size: 0.75em;
+    color: #000;
+    position: relative;
+}
+.popup .diray::placeholder {color: (0, 0, 0, 0.5);}
+.popup .write_btn {
+    width:30px; height: 32px;
+    position: absolute;
+    bottom: 26px; right: 18px;
+}
+.popup .write_btn img {width:100%;}
